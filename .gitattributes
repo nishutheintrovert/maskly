@@ -4,3 +4,6 @@
 # Core Git files
 .gitattributes text eol=lf
 .gitignore text eol=lf
+
+# Detected text files
+*.md text
