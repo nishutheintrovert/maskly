@@ -1,0 +1,8 @@
+{
+  "name": "maskly",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build-masks.mjs"
+  }
+}
