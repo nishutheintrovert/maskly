@@ -6,6 +6,7 @@
 .gitignore text eol=lf
 
 # Detected text files
+*.js text
 *.json text
 *.md text
 *.mjs text
